@@ -323,6 +323,20 @@
       openCommand: 'cardmirror-html-format.open-panel', // "HTML Format: Open Panel"
     },
     {
+      id: 'round-docs',
+      name: 'Round Docs',
+      description: 'Quickly generate the OD and TD docs for a round and share them with your starred partner.',
+      tier: 'premium',
+      version: '1.0.0',
+      author: 'Jacob Scherrer',
+      audience: 'marist', // only shown to Marist codes
+      badge: 'MARIST',
+      accent: ['#6b7280', '#4b5563'],
+      iconColor: '#ffffff',
+      icon: 'od',
+      openCommand: 'cardmirror-round-docs.open-panel', // "Round Docs: Open Panel"
+    },
+    {
       id: 'ribbon-manager',
       name: 'Ribbon Manager',
       description: 'Customize your CardMirror ribbon by choosing exactly which buttons appear and which stay hidden.',
@@ -1783,6 +1797,9 @@
     // The letters "AI" (HTML Format's tile), filled with the tile's icon color.
     ai: '<text x="12" y="16.6" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" ' +
       'font-size="13" font-weight="800" letter-spacing="-0.3" fill="currentColor" stroke="none">AI</text>',
+    // The letters "OD" (Round Docs' tile), same style as "AI". Wider letters, so a smaller size.
+    od: '<text x="12" y="16.4" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" ' +
+      'font-size="11.5" font-weight="800" letter-spacing="-0.4" fill="currentColor" stroke="none">OD</text>',
   };
   function icon(name, size) {
     size = size || 16;
