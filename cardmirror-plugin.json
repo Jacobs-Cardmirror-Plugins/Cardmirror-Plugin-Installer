@@ -1,7 +1,7 @@
 {
   "id": "plugin-installer",
   "name": "Plugin Manager",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "description": "Download plugins",
   "author": "Jacob Scherrer",
   "apiVersion": 1,
