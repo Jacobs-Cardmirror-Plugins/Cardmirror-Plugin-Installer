@@ -362,8 +362,8 @@
       tier: 'premium',
       version: '1.0.0',
       author: 'Jacob Scherrer',
-      audience: 'admin', // only shown to admin codes
-      badge: 'ADMIN',
+      audience: 'marist', // only shown to Marist codes
+      badge: 'MARIST',
       accent: ['#003d76', '#002a52'],
       iconColor: '#ffcb5b',
       icon: 'puzzle',
